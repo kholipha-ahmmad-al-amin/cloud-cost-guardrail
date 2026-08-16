@@ -1,0 +1,14 @@
+{
+  "name": "cloud-cost-guardrail",
+  "title": "Cloud Cost Guardrail",
+  "niche": "educational cost guardrails for cloud resources",
+  "target_user": "cloud learners",
+  "primary_skill": "cloud computing analysis",
+  "secondary_skills": "budgets, alerts, disclaimers",
+  "stack": "Python, Pandas",
+  "kind": "python",
+  "workflow": "Compare resource usage estimates with budget thresholds.",
+  "expected_output": "Guardrail report and scenario chart.",
+  "logic": "cloud-cost",
+  "language": ""
+}
